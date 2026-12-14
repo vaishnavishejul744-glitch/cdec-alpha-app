@@ -1,3 +1,4 @@
+
 package in.cloudblitz.auth.config;
 
 import org.springframework.context.annotation.Bean;
@@ -13,14 +14,41 @@ public class CorsConfig {
 
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
+
         CorsConfiguration configuration = new CorsConfiguration();
-        configuration.setAllowedOriginPatterns(Arrays.asList("*"));
-        configuration.setAllowedMethods(Arrays.asList("GET", "POST", "PUT", "DELETE", "OPTIONS"));
-        configuration.setAllowedHeaders(Arrays.asList("*"));
+
+        // Allow frontend application
+        configuration.setAllowedOrigins(
+            Arrays.asList("https://www.devopsproject.shop")
+        );
+
+        // Allow HTTP methods
+        configuration.setAllowedMethods(
+            Arrays.asList(
+                "GET",
+                "POST",
+                "PUT",
+                "DELETE",
+                "OPTIONS"
+            )
+        );
+
+        // Allow request headers
+        configuration.setAllowedHeaders(
+            Arrays.asList("*")
+        );
+
+        // Allow credentials
         configuration.setAllowCredentials(true);
-        
-        UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
+
+        // Cache preflight response
+        configuration.setMaxAge(3600L);
+
+        UrlBasedCorsConfigurationSource source =
+            new UrlBasedCorsConfigurationSource();
+
         source.registerCorsConfiguration("/**", configuration);
+
         return source;
     }
 }
