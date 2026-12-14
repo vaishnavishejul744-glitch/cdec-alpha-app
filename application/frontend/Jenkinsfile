@@ -14,27 +14,27 @@ pipeline {
     parameters {
         string(
             name: 'S3_BUCKET',
-            defaultValue: 'cdec-alpha-cbzpb3738-dev-frontend', 
+            defaultValue: 'cdec-alpha-cbzpb37384-dev-frontend ', 
             description: 'S3 bucket name for the frontend (e.g. cdec-frontend-dev-frontend)'
         )
         string(
             name: 'CLOUDFRONT_DISTRIBUTION_ID',
-            defaultValue: 'E2TL4UD7PWJ2E3',
+            defaultValue: 'E200T1NU2W5VSL',
             description: 'CloudFront distribution ID (e.g. E1234567890ABC)'
         )
         string(
             name: 'VITE_AUTH_API',
-            defaultValue: 'https://api.infra-software-architect.online/api/auth',
+            defaultValue: 'https://api.devopsproject.shop/api/auth',
             description: 'Auth API URL baked into the build'
         )
         string(
             name: 'VITE_COURSE_API',
-            defaultValue: 'https://api.infra-software-architect.online/api/courses',
+            defaultValue: 'https://api.devopsproject.shop/api/courses',
             description: 'Course API URL baked into the build'
         )
         string(
             name: 'VITE_ENROLL_API',
-            defaultValue: 'https://api.infra-software-architect.online/api/enroll',
+            defaultValue: 'https://api.devopsproject.shop/api/enroll',
             description: 'Enrollment API URL baked into the build'
         )
     }
@@ -48,7 +48,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/AnupDudhe/cdec-alpha-app.git', branch: 'main'
+                git url: 'https://github.com/vaishnavishejul744-glitch/cdec-alpha-app.git', branch: 'main'
             }
         }
 
