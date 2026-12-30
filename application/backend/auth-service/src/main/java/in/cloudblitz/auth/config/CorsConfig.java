@@ -19,7 +19,10 @@ public class CorsConfig {
 
         // Allow frontend application
         configuration.setAllowedOrigins(
-            Arrays.asList("https://www.devopsproject.shop")
+            Arrays.asList(
+                "https://www.cloudblitz.shop",
+                "https://cloudblitz.shop"
+            )
         );
 
         // Allow HTTP methods
