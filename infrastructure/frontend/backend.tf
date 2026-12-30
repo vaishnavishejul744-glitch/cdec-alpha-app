@@ -6,7 +6,7 @@
 
 terraform {
   backend "s3" {
-    bucket  = "cdec-alpha-terraform-state-pb373842"
+    bucket  = "cdec-alpha-terraform-state-pb37382"
     key     = "frontend/terraform.tfstate"
     region  = "us-east-1"
     encrypt = true
