@@ -14,27 +14,27 @@ pipeline {
     parameters {
         string(
             name: 'S3_BUCKET',
-            defaultValue: 'cdec-alpha-cbzpb37384-dev-frontend', 
+            defaultValue: 'cdec-alpha-terraform-state-pb37382-dev-frontend', 
             description: 'S3 bucket name for the frontend (e.g. cdec-frontend-dev-frontend)'
         )
         string(
             name: 'CLOUDFRONT_DISTRIBUTION_ID',
-            defaultValue: 'E200T1NU2W5VSL',
+            defaultValue: 'E1W6N33YXVLB91',
             description: 'CloudFront distribution ID (e.g. E1234567890ABC)'
         )
         string(
             name: 'VITE_AUTH_API',
-            defaultValue: 'https://api.devopsproject.shop/api/auth',
+            defaultValue: 'https://api.cloudblitz.shop/api/auth',
             description: 'Auth API URL baked into the build'
         )
         string(
             name: 'VITE_COURSE_API',
-            defaultValue: 'https://api.devopsproject.shop/api/courses',
+            defaultValue: 'https://api.cloudblitz.shop/api/courses',
             description: 'Course API URL baked into the build'
         )
         string(
             name: 'VITE_ENROLL_API',
-            defaultValue: 'https://api.devopsproject.shop/api/enroll',
+            defaultValue: 'https://api.cloudblitz.shop/api/enroll',
             description: 'Enrollment API URL baked into the build'
         )
     }
